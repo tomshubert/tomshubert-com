@@ -53,7 +53,7 @@ H3 = {
   "Sharing with outsiders": "share", "Optional backup &amp; 24/7 monitoring": "database",
   # Security
   "Multifactor sign-in": "key", "Email filtering": "mail", "Protected computers": "monitor",
-  "Optional 24/7 monitoring": "eye", "Backups": "database", "Spotting scams": "alert",
+  "Ongoing monitoring": "eye", "Sign-in Protection": "shield", "PC Care": "monitor", "Optional add-on: 24/7 security operations center": "clock", "Backups": "database", "Spotting scams": "alert",
   "People who leave": "user-minus", "When something goes wrong": "buoy",
   "Secure remote access": "lock",
   # Phone Service

@@ -16,4 +16,4 @@ Static site for Tom Shubert IT Consulting. Multi-page: Home, Microsoft 365, Secu
 - Experience stat stays "40+ years in IT" (Tom prefers it; no exact or auto-updating count).
 - Tom supports clients with offices across the U.S. and employees worldwide, remotely; onsite visits in Southern California. Never cite specific client locations (no cities, states or countries).
 - Contact form posts to a Google Apps Script web app ("tomshubert.com contact form") in tom@tomshubert.com, which emails info@tomshubert.com. Never route this site through Brevo (that belongs to FAKES.COM).
-- Security page: practical protections Tom sets up and maintains. Never present Tom as a security expert or a security firm.
+- Security page: practical protections Tom sets up and maintains, plus "Monitoring plans" (#monitoring): Sign-in Protection (M365) and PC Care, with an optional 24/7 SOC add-on (Sign-in Protection only). No plan prices on the site. Never present Tom as a security expert or a security firm.

@@ -279,3 +279,12 @@ h1.page-title{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:300;margin:0 0 .5em
 .fakes-plate{margin-top:14px;transition:transform .15s}.fakes-plate:hover{transform:translateY(-1px)}
 .m365-grid ol{margin:.6rem 0 0 1.1rem;padding:0;display:grid;gap:.35rem}.m365-grid li{line-height:1.5}
 .dl-row{display:flex;flex-wrap:wrap;gap:12px;margin:1.6rem 0 .4rem}
+/* Monitoring plans */
+.plans{margin-top:3.5rem}
+.plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.25rem;margin-top:1.5rem}
+.plan{border:1px solid rgba(255,255,255,.12);border-top:3px solid var(--red,#e3242b);border-radius:12px;padding:1.5rem 1.6rem;background:rgba(255,255,255,.03)}
+.plan h3{margin:0 0 .2rem}
+.plan-sub{margin:0 0 .9rem;opacity:.7;font-size:.92rem}
+.plan ul{margin:0;padding-left:1.1rem;display:grid;gap:.45rem;line-height:1.5}
+.plan-addon{margin-top:1.25rem;border-top-color:rgba(255,255,255,.25)}
+.plan-addon p{margin:.4rem 0 0}

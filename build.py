@@ -21,7 +21,7 @@ PAGES = [
    "Microsoft 365 support for small businesses: moving off old servers to SharePoint, OneDrive, Exchange Online and Teams, set up right and looked after, with optional backup and 24/7 monitoring.",
    ["m365", "cta"]),
   ("security.html", "/security", "Small Business IT Security & Backups | Tom Shubert IT",
-   "Practical security for small offices: multifactor sign-in, email filtering, protected computers, optional 24/7 Microsoft 365 monitoring, backups and help when something goes wrong.",
+   "Practical security for small offices: multifactor sign-in, email filtering, backups, plus monthly Sign-in Protection for Microsoft 365 and PC Care computer monitoring, with personal response from Tom.",
    ["security", "cta"]),
   ("phone-service.html", "/phone-service", "Business Phone Service: Nextiva & RingCentral | Tom Shubert IT",
    "Cloud business phone service from a Nextiva and RingCentral channel partner: choosing the right service, keeping your numbers, setup, training and ongoing support.",
