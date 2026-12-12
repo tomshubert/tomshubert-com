@@ -123,7 +123,36 @@ def build():
     urls = [p for _, p, *_ in PAGES] + [p for _, p in LEGAL]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"  <url><loc>https://tomshubert.com{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+    write_headers()
     print("built", len(PAGES) + len(LEGAL), "pages")
+
+def write_headers():
+    """Security headers for Cloudflare Pages. The script policy lists a hash of each inline script,
+    so it updates itself whenever a script changes. HSTS deliberately has no includeSubDomains:
+    some subdomains (admin, cpanel, remote) still point at other servers."""
+    import base64, hashlib
+    hashes = set()
+    for f in ROOT.glob("*.html"):
+        for m in re.finditer(r"<script>(.*?)</script>", f.read_text(), re.S):
+            hashes.add("'sha256-" + base64.b64encode(hashlib.sha256(m.group(1).encode()).digest()).decode() + "'")
+    csp = ("default-src 'self'; "
+           f"script-src 'self' {' '.join(sorted(hashes))} https://static.cloudflareinsights.com; "
+           "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+           "font-src 'self' https://fonts.gstatic.com; "
+           "img-src 'self' data:; "
+           "connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com; "
+           "frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'")
+    (ROOT / "_headers").write_text(
+        "/*\n"
+        "  Strict-Transport-Security: max-age=31536000\n"
+        "  X-Content-Type-Options: nosniff\n"
+        "  X-Frame-Options: DENY\n"
+        "  Referrer-Policy: strict-origin-when-cross-origin\n"
+        "  Permissions-Policy: camera=(), microphone=(), geolocation=()\n"
+        f"  {CSP_HEADER}: {csp}\n")
+
+# Report-only until tested live; switch to "Content-Security-Policy" to enforce.
+CSP_HEADER = "Content-Security-Policy-Report-Only"
 
 if __name__ == "__main__":
     build()
