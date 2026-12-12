@@ -41,7 +41,7 @@ H3 = {
   "Clients &amp; stories": "briefcase", "Phone service": "phone", "About Tom": "user",
   # Home: how I work
   "You deal with me": "user", "Remote first, anywhere": "globe",
-  "No contract required": "clock", "Plain answers": "chat",
+  "No long-term contract required": "clock", "Plain answers": "chat",
   # Services
   "Computers &amp; support": "monitor", "Networks &amp; wireless": "wifi",
   "Business phone service": "phone", "Security &amp; backups": "shield",
