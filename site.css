@@ -310,3 +310,4 @@ h1.page-title{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:300;margin:0 0 .5em
 .landing .m365-grid>.wide{grid-column:1/-1}
 .phone-examples{margin-top:2.2rem}
 .phone-examples .industry-grid{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.hero-fit{margin:14px 0 0;color:var(--ink-2);font-size:.95rem}
