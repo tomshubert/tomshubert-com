@@ -299,7 +299,7 @@ h1.page-title{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:300;margin:0 0 .5em
 .hero-photo figcaption{margin-top:18px;font-family:var(--display);font-size:1.05rem;color:var(--ink)}
 .hero-photo figcaption span{display:block;font-family:var(--mono,monospace);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red-2);margin-top:4px}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-photo{display:none}.hero{padding-top:140px;padding-bottom:48px}}
-.hero-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,.55fr);gap:48px}
+@media (min-width:861px){.hero-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,.55fr);gap:48px}}
 .hero h1{max-width:none;font-size:clamp(2.4rem,4.6vw,4rem);line-height:1.08}
 .hero-photo img{width:min(100%,300px);height:auto;aspect-ratio:1/1;display:inline-block}
 .hero h1{font-size:clamp(2.3rem,4vw,3.6rem)}.hero h1 .h1-2{display:block}

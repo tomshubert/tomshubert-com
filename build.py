@@ -15,7 +15,7 @@ NAV = [("/", "Home"), ("/microsoft-365", "Microsoft 365"), ("/security", "Securi
 PAGES = [
   # (file, path, title, description, sections)
   ("index.html", "/", "Tom Shubert IT Consulting | IT Consultant in Calabasas & Los Angeles",
-   "Hands-on IT support for small businesses, based in Calabasas, CA and supporting clients across the U.S.: Microsoft 365, networks, computers, phones and websites. No help desk, no monthly contract required.",
+   "Hands-on IT support for small businesses, based in Calabasas, CA and supporting clients across the U.S.: Microsoft 365, networks, computers, phones and websites. No help desk, no long-term contract required.",
    ["hero", "personal", "anywhere", "overview", "how", "cta"]),
   ("microsoft-365.html", "/microsoft-365", "Microsoft 365, SharePoint & OneDrive Support | Tom Shubert IT",
    "Microsoft 365 support for small businesses: moving off old servers to SharePoint, OneDrive, Exchange Online and Teams, set up right and looked after, with optional backup and 24/7 monitoring.",
