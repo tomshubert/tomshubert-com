@@ -38,6 +38,15 @@ PAGES = [
   ("about.html", "/about", "About Tom Shubert, IT Consultant Since 1982 | Tom Shubert IT",
    "Tom Shubert has been doing IT since 1982, from mainframes at Coca-Cola to today's cloud. Hands-on, relationship-driven support for small businesses.",
    ["about", "cta"]),
+  ("law-firms.html", "/law-firms", "IT Support for Law Firms | Tom Shubert IT Consulting",
+   "Hands-on IT support for law firms, from solo practices to multi-partner firms: Microsoft 365 documents and email, privacy safeguards, remote access and office equipment. Work directly with Tom.",
+   ["law-firms", "cta"]),
+  ("medical-offices.html", "/medical-offices", "IT Support for Medical & Dental Offices | Tom Shubert IT",
+   "IT support for medical and dental practices: front-desk and exam-room computers, coordination with practice software vendors, patient-information safeguards and multi-office setups.",
+   ["medical-offices", "cta"]),
+  ("calabasas.html", "/calabasas", "IT Support in Calabasas, CA | Tom Shubert IT Consulting",
+   "IT consultant based in Calabasas, CA: fast remote help, onsite visits across Southern California, Microsoft 365, security, phones and networks for small businesses.",
+   ["calabasas", "cta"]),
   ("contact.html", "/contact", "Contact Tom Shubert IT Consulting | Calabasas, CA",
    "Call 818.635.6777, email info@tomshubert.com or send a message to Tom Shubert IT Consulting in Calabasas, CA. Remote support nationwide, onsite in Southern California.",
    ["contact"]),
@@ -90,7 +99,7 @@ def header(path, overlay):
 FOOTER = '''<footer class="wrap site-footer">
   <div class="footer-row">
     <p>&copy; <span id="yr">2026</span> Tom Shubert IT Consulting &middot; 818.635.6777 &middot; <a href="mailto:info@tomshubert.com">info@tomshubert.com</a></p>
-    <p><a href="/remote-help"><b>Get remote help</b></a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms of Use</a> &middot; <a href="/agreement">Client Service Agreement</a> &middot; Free scam alerts at <a href="https://fakes.com">FAKES.COM</a> &middot; Websites by <a href="https://yourweb.com">YourWEB Services</a></p>
+    <p><a href="/remote-help"><b>Get remote help</b></a> &middot; <a href="/law-firms">IT for law firms</a> &middot; <a href="/medical-offices">Medical offices</a> &middot; <a href="/calabasas">Calabasas</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms of Use</a> &middot; <a href="/agreement">Client Service Agreement</a> &middot; Free scam alerts at <a href="https://fakes.com">FAKES.COM</a> &middot; Websites by <a href="https://yourweb.com">YourWEB Services</a></p>
   </div>
 </footer>'''
 
