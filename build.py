@@ -152,7 +152,7 @@ def write_headers():
         f"  {CSP_HEADER}: {csp}\n")
 
 # Report-only until tested live; switch to "Content-Security-Policy" to enforce.
-CSP_HEADER = "Content-Security-Policy-Report-Only"
+CSP_HEADER = "Content-Security-Policy"
 
 if __name__ == "__main__":
     build()
