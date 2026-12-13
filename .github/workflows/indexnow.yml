@@ -1,0 +1,36 @@
+name: IndexNow
+# After each update to main, tell IndexNow search engines (Bing, Yandex, etc.) which pages changed.
+on:
+  push:
+    branches: [main]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for Cloudflare Pages to publish
+        run: sleep 120
+      - name: Submit changed pages
+        run: |
+          KEY=affbb1b09203b9f32d69d050f537654a
+          CHANGED=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v '^src/' | grep -v '/' || true)
+          URLS=$(python3 - "$CHANGED" <<'PY'
+          import json, sys, re
+          files = [f for f in sys.argv[1].split() if f != "404.html"]
+          sitemap = open("sitemap.xml").read()
+          listed = set(re.findall(r"<loc>([^<]+)</loc>", sitemap))
+          urls = []
+          for f in files:
+              page = f[:-5]
+              u = "https://tomshubert.com/" + ("" if page == "index" else page)
+              if u in listed: urls.append(u)
+          print(json.dumps(urls))
+          PY
+          )
+          echo "Changed: $URLS"
+          if [ "$URLS" = "[]" ]; then echo "No pages changed"; exit 0; fi
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"tomshubert.com\",\"key\":\"$KEY\",\"keyLocation\":\"https://tomshubert.com/$KEY.txt\",\"urlList\":$URLS}"
