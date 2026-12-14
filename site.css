@@ -2,7 +2,7 @@
 :root{
   --bg:#0b0e13; --bg-2:#11161e; --card:#151b24; --rule:#232c38;
   --ink:#eef1f5; --ink-2:#a3adba; --ink-3:#8b95a3;
-  --red:#e0313f; --red-2:#ff5664; --red-ink:#ffffff;
+  --red:#d62a38; --red-2:#ff5664; --red-ink:#ffffff;
   --display:"Poppins","Helvetica Neue",Arial,sans-serif; --body:"Inter","Helvetica Neue",Arial,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
   color-scheme:dark;
